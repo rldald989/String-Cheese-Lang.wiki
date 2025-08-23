@@ -3,7 +3,7 @@ To "print" or "read" in the String Cheese Lang, you will need to first define a 
 
 #Examples
 ```
-<span style="color:red">int</span> a : 5
+int a : 5
 print : a
 ```
 This will print the int a without adding a newline, which will be 5.
