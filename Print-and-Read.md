@@ -12,3 +12,12 @@ string day : "The day is "
 printl : day
 ```
 This will print the string variable "day" and add a new line.
+```
+string input : ""
+
+read : input
+readl : input
+```
+This will read input from whatever terminal you use and store it into the string "input", keep in mind only the first word will be read in.
+However, the next line, "readl" will read in the full line and store it in the "input" string variable.
+```
