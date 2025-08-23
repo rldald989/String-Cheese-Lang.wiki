@@ -8,7 +8,7 @@ print : a
 ```
 This will print the int a without adding a newline, which will be 5.
 ```cpp
-string day "The day is "
+string day : "The day is "
 printl : day
 ```
 This will print the string variable "day" and add a new line.
