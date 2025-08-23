@@ -1,5 +1,5 @@
 # Printing And Reading
-In the String Cheese Lang, you are able to print and read, there are 2 ways for each in which you can do this. Looking at print, you are able to use "print" which prints without a newline and "printl" which prints with a newline (at this moment escape characters have not been implemented in strings). Now looking at read, you have "read" which will read in the first string in your input, and "readl" which will read the whole line of input. The read statements require a string to store the input.
+In the String Cheese Lang, you are able to print and read, there are 2 ways for each in which you can do this. Looking at print, you are able to use ```print``` which prints without a newline and ```printl``` which prints with a newline (at this moment escape characters have not been implemented in strings). Now looking at read, you have ```read``` which will read in the first string in your input, and ```readl``` which will read the whole line of input. The read statements require a string to store the input.
 
 # Examples
 ```
