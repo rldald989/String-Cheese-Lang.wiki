@@ -14,4 +14,4 @@ $ pacman -S mingw-w64-ucrt-x86_64-gcc
 $ pacman -S make
 ```
 
-Now, you have to add these to your ```Path``` in your <b>```Environment Variables```</b>. The path for gcc/g++ will be something like ```Your Drive:\msys64\ucrt64\bin```. The path for Make will be more like ```Your Drive:\msys64\usr\bin```. Add these two directories to your Path.
+Now, you have to add these to your ```Path``` in your <b>```Environment Variables```</b>. The path for gcc/g++ will be something like ```"Your Drive:\msys64\ucrt64\bin"```. The path for Make will be more like ```"Your Drive:\msys64\usr\bin"```. Add these two directories to your Path.
