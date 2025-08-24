@@ -4,7 +4,8 @@ To start programming in StrC (String Cheese Lang), you want to first compile the
 # MSYS2
 If you need gcc/g++ and make, I recommend <a href="https://www.msys2.org/" target="_blank">MSYS2</a>.
 These to commands should allow you to install what you need:
-<b>gcc/g++:</b>
+
+<b>GCC/G++:</b>
 ```bash
 $ pacman -S mingw-w64-ucrt-x86_64-gcc
 ``` 
