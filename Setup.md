@@ -15,3 +15,6 @@ $ pacman -S make
 ```
 
 Now, you have to add these to your ```Path``` in your <b>```Environment Variables```</b>. The path for gcc/g++ will be something like ```"Your Drive:\msys64\ucrt64\bin"```. The path for Make will be more like ```"Your Drive:\msys64\usr\bin"```. Add these two directories to your Path.
+
+# Running A Script
+To run a script it's as simple as calling ```strc your_file_path.strc``` in your terminal of choice.
