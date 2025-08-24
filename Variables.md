@@ -1,0 +1,1 @@
+In StrC you have variables, such as int, string, and float.
